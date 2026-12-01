@@ -36,3 +36,19 @@ mvn compile exec:java
 ```
 
 O programa cadastra um livro físico e um e-book usando as fábricas, realiza empréstimos e devoluções e demonstra o cadastro e a remoção de observadores. Após remover o observador de SMS do empréstimo do livro, apenas o e-mail recebe a notificação de devolução. Os prazos são calculados conforme o tipo de item. A verificação de atraso só notifica se a data prevista já tiver passado; a execução normal não simula a passagem do tempo.
+
+## Extensão (Parte 2)
+
+### Factory Method estendido
+
+O padrão Factory Method foi estendido para suportar um novo tipo de item do acervo sem alterar o código das classes existentes (`Item`, `ItemFactory`, `LivroFisico`, `Ebook` e suas fábricas):
+
+- `Revista`: novo item concreto em `modelo` que estende `Item`, com prazo de empréstimo de 3 dias e tipo `"Revista"`.
+- `RevistaFactory`: nova fábrica concreta em `factory` que estende `ItemFactory` e implementa `criarItem` retornando uma instância de `Revista`, reaproveitando a lógica comum de `cadastrarItem`.
+
+### Contribuições
+
+| Integrante | Contribuição |
+| --- | --- |
+| Bernardo Marchioro | Criação da classe `Revista` (`modelo`) e documentação do trecho "Factory Method estendido" no README |
+

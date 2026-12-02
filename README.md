@@ -75,3 +75,5 @@ Na saída do console, verifique:
 | Bernardo Marchioro | Criação da classe `Revista` (`modelo`) e documentação do trecho "Factory Method estendido" no README |
 | Arthur Locks | Criação da classe `RevistaFactory` (`factory`) e documentação do trecho "Como executar e testar" no README |
 | Mateus Inácio | Criação da classe `NotificadorWhatsApp` (`observer`) e documentação do trecho "Observer estendido" no README |
+| Luiz Coral | Integração no `Main.java`: cadastro da revista pela `RevistaFactory`, empréstimo com e-mail e WhatsApp como observers e devolução; tabela de contribuições da Parte 2 no README |
+

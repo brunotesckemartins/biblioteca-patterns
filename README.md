@@ -46,9 +46,24 @@ O padrão Factory Method foi estendido para suportar um novo tipo de item do ace
 - `Revista`: novo item concreto em `modelo` que estende `Item`, com prazo de empréstimo de 3 dias e tipo `"Revista"`.
 - `RevistaFactory`: nova fábrica concreta em `factory` que estende `ItemFactory` e implementa `criarItem` retornando uma instância de `Revista`, reaproveitando a lógica comum de `cadastrarItem`.
 
+### Como executar e testar
+
+Requisitos: Java 17 e Maven. Na raiz do projeto, execute:
+
+```bash
+mvn compile exec:java
+```
+
+Na saída do console, verifique:
+
+1. O cadastro de um item do tipo `Revista` via `RevistaFactory` com prazo de empréstimo de 3 dias.
+2. O empréstimo e a devolução da revista disparando notificações para os observadores cadastrados (incluindo e-mail, SMS e WhatsApp).
+3. A manutenção do comportamento original para `LivroFisico` (14 dias) e `Ebook` (7 dias), sem alteração nas classes existentes de fábrica e notificação.
+
 ### Contribuições
 
 | Integrante | Contribuição |
 | --- | --- |
 | Bernardo Marchioro | Criação da classe `Revista` (`modelo`) e documentação do trecho "Factory Method estendido" no README |
+| Arthur Locks | Criação da classe `RevistaFactory` (`factory`) e documentação do trecho "Como executar e testar" no README |
 
